@@ -6,8 +6,8 @@ from app.database import engine, get_db
 from app.api import auth, lobby, users 
 from app.database import Base
 
-Base.metadata.create_all(bind=engine)
-Base.metadata.create_all(bind=engine)
+# УДАЛИТЬ одну из этих строк! Оставьте только одну:
+Base.metadata.create_all(bind=engine)  # ← ТОЛЬКО ОДНА ЭТА СТРОКА
 
 class CustomJSONResponse(JSONResponse):
     media_type = "application/json; charset=utf-8"
